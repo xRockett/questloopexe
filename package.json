@@ -1,0 +1,11 @@
+{
+  "name": "questloop-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/main/main.ts",
+  "scripts": {
+    "postinstall": "cd src/renderer && npm i",
+    "start": "electron-forge start",
+    "make": "electron-forge make"
+  }
+}
